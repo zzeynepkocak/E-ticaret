@@ -1,0 +1,38 @@
+export const mockProducts = [
+  {
+    id: 'mock-1',
+    name: 'Wireless Headphones',
+    description: 'Noise cancelling over-ear headphones',
+    price: 149.99,
+    image: 'https://images.unsplash.com/photo-1519677100203-a0e668c92439',
+    stock: 12,
+    category: 'Electronics',
+  },
+  {
+    id: 'mock-2',
+    name: 'Smart Watch',
+    description: 'Fitness tracking and notifications',
+    price: 89.99,
+    image: 'https://images.unsplash.com/photo-1523275335684-37898b6baf30',
+    stock: 8,
+    category: 'Electronics',
+  },
+  {
+    id: 'mock-3',
+    name: 'Backpack',
+    description: 'Water resistant everyday backpack',
+    price: 59.0,
+    image: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee',
+    stock: 20,
+    category: 'Accessories',
+  },
+  {
+    id: 'mock-4',
+    name: 'Running Shoes',
+    description: 'Lightweight shoes for daily runs',
+    price: 99.5,
+    image: 'https://images.unsplash.com/photo-1542291026-7eec264c27ff',
+    stock: 15,
+    category: 'Sports',
+  },
+]
